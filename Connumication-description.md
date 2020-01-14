@@ -50,7 +50,7 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 
 | Address | Function code (0x60) | Start address | Bytes count | CRC     |
 |:---:    |:---:                 |:---:          |:---:        |:---:    |
-| 1 byte  | 1 byte               | 4 bytes       | 2 byte      | 2 bytes |
+| 1 byte  | 1 byte               | 4 bytes       | 1 byte      | 2 bytes |
 
 **Response**
 
@@ -63,7 +63,7 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 
 | Address | Function code (0x61) | Start address | Bytes count | Data    | CRC     |
 |:---:    |:---:                 |:---:          |:---:        |:---:    |:---:    |
-| 1 byte  | 1 byte               | 4 bytes       | 2 byte      | N bytes | 2 bytes |
+| 1 byte  | 1 byte               | 4 bytes       | 1 byte      | N bytes | 2 bytes |
 
 **Response**
 
