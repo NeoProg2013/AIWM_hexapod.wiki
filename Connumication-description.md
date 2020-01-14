@@ -1,0 +1,72 @@
+# Communication description
+
+Hexapod using Modbus protocol for communication with external software. Also this protocol using for get service information and write data to configuration storage through extended Modbus commands: SERVICE_READ_MEMORY (0x64) and SERVICE_WRITE_MEMORY (0x65).
+
+***
+
+### 1. Read holding registers (standart)
+**Request**
+
+| Address | Function code (0x03) | Start address | Registers count | CRC     |
+|:---:    |:---:                 |:---:          |:---:            |:---:    |
+| 1 byte  | 1 byte               | 2 bytes       | 2 byte          | 2 bytes |
+
+**Response**
+
+| Address | Function code (0x03) | Bytes count | Registers value     | CRC     |
+|:---:    |:---:                 |:---:        |:---:                |:---:    |
+| 1 byte  | 1 byte               | 2 bytes     | 2 * registers count | 2 bytes |
+
+### 2. Write holding registers (standart)
+**Request**
+
+| Address | Function code (0x10) | Start address | Registers count | Bytes count | Registers value | CRC     |
+|:---:    |:---:                 |:---:          |:---:            |:---:        | :---:           | :---:   |
+| 1 byte  | 1 byte               | 2 bytes       | 2 bytes         | 1 byte      | N bytes         | 2 bytes |
+
+**Response**
+
+| Address | Function code (0x10) | Registers count | CRC     |
+|:---:    |:---:                 |:---:            |:---:    |
+| 1 byte  | 1 byte               | 2 bytes         | 2 bytes |
+
+### 3. Read input registers (standart)
+**Request**
+
+| Device address | Function code (0x04) | Start address for read | Registers count for read | CRC |
+|:---: |:---: |:---: |:---: |:---: |
+| 1 byte | 1 byte | 2 bytes | 2 byte | 2 bytes |
+
+**Response**
+
+| Device address | Function code (0x04) | Bytes count | Data | CRC |
+|:---: |:---: |:---: |:---: |:---: |
+| 1 byte | 1 byte | 2 bytes | 2 * registers count | 2 bytes |
+
+***
+
+### 4. Service: read from configuration storage (custom)
+**Request**
+
+| Address | Function code (0x60) | Start address | Bytes count | CRC     |
+|:---:    |:---:                 |:---:          |:---:        |:---:    |
+| 1 byte  | 1 byte               | 4 bytes       | 2 byte      | 2 bytes |
+
+**Response**
+
+| Address | Function code (0x60) | Bytes count | Data   | CRC     |
+|:---:    |:---:                 |:---:        |:---:   |:---:    |
+| 1 byte  | 1 byte               | 1 bytes     | N byte | 2 bytes |
+
+### 5. Service: read to configuration storage (custom)
+**Request**
+
+| Address | Function code (0x61) | Start address | Bytes count | Data    | CRC     |
+|:---:    |:---:                 |:---:          |:---:        |:---:    |:---:    |
+| 1 byte  | 1 byte               | 4 bytes       | 2 byte      | N bytes | 2 bytes |
+
+**Response**
+
+| Address | Function code (0x61) | Bytes count | CRC    |
+|:---:    |:---:                 |:---:        |:---:   |
+| 1 byte  | 1 byte               | 2 bytes     | N byte |
