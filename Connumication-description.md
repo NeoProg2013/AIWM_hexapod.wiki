@@ -48,25 +48,25 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 ### 4. Service: read from configuration storage (custom)
 **Request**
 
-| Address | Function code (0x60) | Start address | Bytes count | CRC     |
+| Address | Function code (0x64) | Start address | Bytes count | CRC     |
 |:---:    |:---:                 |:---:          |:---:        |:---:    |
 | 1 byte  | 1 byte               | 4 bytes       | 1 byte      | 2 bytes |
 
 **Response**
 
-| Address | Function code (0x60) | Bytes count | Data   | CRC     |
+| Address | Function code (0x64) | Bytes count | Data   | CRC     |
 |:---:    |:---:                 |:---:        |:---:   |:---:    |
 | 1 byte  | 1 byte               | 1 bytes     | N byte | 2 bytes |
 
 ### 5. Service: read to configuration storage (custom)
 **Request**
 
-| Address | Function code (0x61) | Start address | Bytes count | Data    | CRC     |
+| Address | Function code (0x65) | Start address | Bytes count | Data    | CRC     |
 |:---:    |:---:                 |:---:          |:---:        |:---:    |:---:    |
 | 1 byte  | 1 byte               | 4 bytes       | 1 byte      | N bytes | 2 bytes |
 
 **Response**
 
-| Address | Function code (0x61) | Bytes count | CRC    |
+| Address | Function code (0x65) | Bytes count | CRC    |
 |:---:    |:---:                 |:---:        |:---:   |
 | 1 byte  | 1 byte               | 2 bytes     | N byte |
