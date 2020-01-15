@@ -43,7 +43,7 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 
 ***
 
-### 4. Service: read from memory (custom)
+### 4. Service: read memory (custom)
 **Request**
 
 | Address | Function code (0x64) | Memory type | Start address | Bytes count | CRC     |
@@ -61,7 +61,7 @@ Memory type:
 |:---:    |:---:                 |:---:        |:---:   |:---:    |
 | 1 byte  | 1 byte               | 1 bytes     | N byte | 2 bytes |
 
-### 5. Service: write to memory (custom)
+### 5. Service: write memory (custom)
 **Request**
 
 | Address | Function code (0x65) | Memory type | Start address | Bytes count | Data    | CRC     |
