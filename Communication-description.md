@@ -1,6 +1,6 @@
 Hexapod using Modbus protocol for communication with external software. Also this protocol using for get service information and write data to configuration storage through extended Modbus commands: SERVICE_READ_MEMORY (0x64) and SERVICE_WRITE_MEMORY (0x65).
 
-Full ModBus frame size should be less 256 bytes
+Full ModBus frame size should be less 256 bytes. If need more information about ModBus protocol, please see [ModBus specification](http://www.modbus.org/docs/Modbus_Application_Protocol_V1_1b.pdf)
 
 ***
 
