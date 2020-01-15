@@ -66,7 +66,7 @@ Memory type:
 
 | Address | Function code (0x65) | Memory type | Start address | Bytes count | Data    | CRC     |
 |:---:    |:---:                 |:---:        |:---:          |:---:        |:---:    |:---:    |
-| 1 byte  | 1 byte               | 1 bytes     | 1 bytes       | 1 byte      | N bytes | 2 bytes |
+| 1 byte  | 1 byte               | 1 bytes     | 4 bytes       | 1 byte      | N bytes | 2 bytes |
 
 Memory type:
 - 0x00: internal RAM memory (not supported)
