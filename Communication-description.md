@@ -43,12 +43,17 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 
 ***
 
-### 4. Service: read from internal memory (custom)
+### 4. Service: read from memory (custom)
 **Request**
 
-| Address | Function code (0x64) | Start address | Bytes count | CRC     |
-|:---:    |:---:                 |:---:          |:---:        |:---:    |
-| 1 byte  | 1 byte               | 4 bytes       | 1 byte      | 2 bytes |
+| Address | Function code (0x64) | Memory type | Start address | Bytes count | CRC     |
+|:---:    |:---:                 |:---:        |:---:          |:---:        |:---:    |
+| 1 byte  | 1 byte               | 1 bytes     | 4 bytes       | 1 byte      | 2 bytes |
+
+Memory type:
+- 0x00: internal RAM memory (not supported)
+- 0x01: internal FLASH memory (not supported)
+- 0x02: external EEPROM memory
 
 **Response**
 
@@ -56,12 +61,17 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 |:---:    |:---:                 |:---:        |:---:   |:---:    |
 | 1 byte  | 1 byte               | 1 bytes     | N byte | 2 bytes |
 
-### 5. Service: write to internal memory (custom)
+### 5. Service: write to memory (custom)
 **Request**
 
-| Address | Function code (0x65) | Start address | Bytes count | Data    | CRC     |
-|:---:    |:---:                 |:---:          |:---:        |:---:    |:---:    |
-| 1 byte  | 1 byte               | 4 bytes       | 1 byte      | N bytes | 2 bytes |
+| Address | Function code (0x65) | Memory type | Start address | Bytes count | Data    | CRC     |
+|:---:    |:---:                 |:---:        |:---:          |:---:        |:---:    |:---:    |
+| 1 byte  | 1 byte               | 1 bytes     | 1 bytes       | 1 byte      | N bytes | 2 bytes |
+
+Memory type:
+- 0x00: internal RAM memory (not supported)
+- 0x01: internal FLASH memory (not supported)
+- 0x02: external EEPROM memory
 
 **Response**
 
