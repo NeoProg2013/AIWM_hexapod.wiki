@@ -77,4 +77,4 @@ Memory type:
 
 | Address | Function code (0x65) | Bytes count | CRC    |
 |:---:    |:---:                 |:---:        |:---:   |
-| 1 byte  | 1 byte               | 2 bytes     | N byte |
+| 1 byte  | 1 byte               | 1 bytes     | N byte |
