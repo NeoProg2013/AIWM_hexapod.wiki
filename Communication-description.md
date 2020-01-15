@@ -11,9 +11,9 @@ Standart ModBus commands is not supported. Hexapod using only ModBus frame forma
 |:---:    |:---:                 |:---:           |:---:          |:---:        |:---:    |
 | 1 byte  | 1 byte               | 1 bytes        | 4 bytes       | 1 byte      | 2 bytes |
 
-Memory type:
-- 0x00: internal RAM memory
-- 0x01: external EEPROM memory
+Memory section:
+- 0x00: RAM section
+- 0x01: EEPROM section
 
 **Response**
 
@@ -28,9 +28,9 @@ Memory type:
 |:---:    |:---:                 |:---:           |:---:          |:---:        |:---:    |:---:    |
 | 1 byte  | 1 byte               | 1 bytes        | 4 bytes       | 1 byte      | N bytes | 2 bytes |
 
-Memory type:
-- 0x00: internal RAM memory
-- 0x01: external EEPROM memory
+Memory section:
+- 0x00: RAM section
+- 0x01: EEPROM section
 
 **Response**
 
