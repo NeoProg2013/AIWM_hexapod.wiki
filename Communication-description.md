@@ -1,4 +1,4 @@
-Hexapod using Modbus-like protocol with custom commands for communication with external software. This protocol using for get service information and write data to configuration storage through extended Modbus commands: READ_MEMORY (0x64) and WRITE_MEMORY (0x65).
+Hexapod use Modbus-like protocol with custom commands for communication with external software. This protocol using for get service information and write data to configuration storage through extended Modbus commands: READ_MEMORY (0x64) and WRITE_MEMORY (0x65).
 
 ***
 
