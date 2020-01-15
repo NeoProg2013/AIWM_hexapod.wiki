@@ -1,5 +1,3 @@
-# Communication description
-
 Hexapod using Modbus protocol for communication with external software. Also this protocol using for get service information and write data to configuration storage through extended Modbus commands: SERVICE_READ_MEMORY (0x64) and SERVICE_WRITE_MEMORY (0x65).
 
 ***
