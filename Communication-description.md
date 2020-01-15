@@ -56,7 +56,7 @@ Hexapod using Modbus protocol for communication with external software. Also thi
 |:---:    |:---:                 |:---:        |:---:   |:---:    |
 | 1 byte  | 1 byte               | 1 bytes     | N byte | 2 bytes |
 
-### 5. Service: read to configuration storage (custom)
+### 5. Service: write to configuration storage (custom)
 **Request**
 
 | Address | Function code (0x65) | Start address | Bytes count | Data    | CRC     |
