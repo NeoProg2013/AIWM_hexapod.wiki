@@ -9,7 +9,7 @@ Standart ModBus commands is not supported. Hexapod using only ModBus frame forma
 
 | Address | Function code (0x64) | Memory section | Start address | Bytes count | CRC     |
 |:---:    |:---:                 |:---:           |:---:          |:---:        |:---:    |
-| 1 byte  | 1 byte               | 1 bytes        | 4 bytes       | 1 byte      | 2 bytes |
+| 1 byte  | 1 byte               | 1 bytes        | 2 bytes       | 1 byte      | 2 bytes |
 
 Memory section:
 - 0x00: RAM section
@@ -26,7 +26,7 @@ Memory section:
 
 | Address | Function code (0x65) | Memory section | Start address | Bytes count | Data    | CRC     |
 |:---:    |:---:                 |:---:           |:---:          |:---:        |:---:    |:---:    |
-| 1 byte  | 1 byte               | 1 bytes        | 4 bytes       | 1 byte      | N bytes | 2 bytes |
+| 1 byte  | 1 byte               | 1 bytes        | 2 bytes       | 1 byte      | N bytes | 2 bytes |
 
 Memory section:
 - 0x00: RAM section
